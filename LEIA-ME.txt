@@ -1,0 +1,28 @@
+CAMILIA DREAMS — ARQUIVOS PARA O GITHUB
+
+ESTRUTURA QUE DEVE FICAR NA RAIZ DO REPOSITÓRIO:
+
+.github/
+  workflows/
+    android.yml
+www/
+  index.html
+  style.css
+  game.js
+package.json
+capacitor.config.json
+LEIA-ME.txt
+
+COMO ENVIAR:
+1. Abra seu repositório no GitHub.
+2. Toque em Add file (Adicionar arquivo) e escolha Upload files.
+3. Extraia este ZIP no celular/computador.
+4. Envie os ARQUIVOS E PASTAS que estão dentro de Camellia_Dreams_APK_GitHub para a raiz do repositório.
+   Não envie o ZIP fechado.
+5. Faça o commit.
+6. Abra a aba Actions no GitHub e selecione "Gerar APK - Camellia Dreams".
+7. Quando terminar com sucesso, abra a execução e baixe o artefato "Camellia-Dreams-APK".
+
+IMPORTANTE:
+Este pacote prepara a geração do APK pelo GitHub Actions. O APK ainda não está compilado.
+O jogo incluído é um protótipo inicial, não a versão completa com todos os recursos planejados.
